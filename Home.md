@@ -1,4 +1,4 @@
-[TOC]
+
 # 前言
 我们现在项目中使用node + webpack + gulp。虽然平时会简单的使用，但是对里面具体的原理和框架结构并不是很了解，所以打算学习下gulp。
 
@@ -10,8 +10,8 @@ Gulp基于Node.js的前端构建工具，通过Gulp的插件可以实现前端�
 ```JavaScript
 cnpm install gulp -g
 ```
-![](file:///C:/Users/sela/Documents/My%20Knowledge/temp/8b242434-ce8e-4092-b600-da24012c0b76/128/index_files/800db0db-5ea1-4f45-9a9a-81fb9cc62408.png)
 
+![](http://a6681a42.fromwiz.com/share/resources/8b242434-ce8e-4092-b600-da24012c0b76/index_files/800db0db-5ea1-4f45-9a9a-81fb9cc62408.png)
  
 项目本地安装下gulp，否则会报下面的错误。
 ```javascript
@@ -441,7 +441,6 @@ http://www.tuicool.com/articles/QzaqAbF
 
 Edits In Multiple Browsers For Free
 https://addyosmani.com/blog/browser-sync/
-
 
 
 
